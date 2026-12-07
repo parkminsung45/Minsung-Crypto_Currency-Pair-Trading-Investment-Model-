@@ -1,9 +1,9 @@
 {
-  "cash_krw": 467200.0178876163,
-  "position": 1,
-  "entry_spread": -3.7050216254754353,
+  "cash_krw": 469325.89650690777,
+  "position": 0,
+  "entry_spread": 0.0,
   "entry_price_a": 1054.0,
   "entry_price_b": 84700.0,
-  "coin_a_qty": 133.01903793745797,
-  "coin_b_qty": -1.6552782288793473
+  "coin_a_qty": 0.0,
+  "coin_b_qty": 0.0
 }
