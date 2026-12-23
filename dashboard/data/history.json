@@ -26162,5 +26162,52 @@
         "explanation": "스프레드 z-score -0.57 (평균보다 낮은 쪽) — 포지션 청산 (모델 확신도 83%)."
       }
     }
+  },
+  {
+    "date": "2026-12-23T21:46:07Z",
+    "portfolio_value": 956853.165150946,
+    "daily_return_pct": -0.060013803668135246,
+    "weights": {
+      "BTC": 0.09417193670914155,
+      "ETH": -0.09567960422392371,
+      "XRP": 0.0,
+      "SOL": 0.0,
+      "CASH": 0.8101484590669348
+    },
+    "actions": {
+      "BTC": "HOLD",
+      "ETH": "HOLD",
+      "XRP": "HOLD",
+      "SOL": "HOLD"
+    },
+    "dry_run": true,
+    "reasoning": {
+      "BTC/ETH": {
+        "spread_zscore": -1.2358094334359508,
+        "spread_change": 0.007160445090637069,
+        "unrealized_pnl_obs": -6.246931147956927,
+        "action_probs": {
+          "HOLD": 0.0012746368302032351,
+          "ENTER_LONG": 0.9424455761909485,
+          "ENTER_SHORT": 0.017012234777212143,
+          "EXIT": 0.039267607033252716
+        },
+        "chosen_action": "ENTER_LONG",
+        "explanation": "스프레드 z-score -1.24 (평균보다 낮은 쪽) — BTC 매수/ETH 매도로 롱 진입 (모델 확신도 94%)."
+      },
+      "XRP/SOL": {
+        "spread_zscore": 4.0212637111059815,
+        "spread_change": 0.14249269402157072,
+        "unrealized_pnl_obs": 0.0,
+        "action_probs": {
+          "HOLD": 0.28076809644699097,
+          "ENTER_LONG": 0.0003126789815723896,
+          "ENTER_SHORT": 0.07744298875331879,
+          "EXIT": 0.6414762735366821
+        },
+        "chosen_action": "EXIT",
+        "explanation": "스프레드 z-score +4.02 (평균보다 높은 쪽) — 포지션 청산 (모델 확신도 64%)."
+      }
+    }
   }
 ]
