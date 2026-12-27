@@ -26820,5 +26820,52 @@
         "explanation": "스프레드 z-score +0.00 (평균보다 높은 쪽) — 기존 포지션 유지 (모델 확신도 43%)."
       }
     }
+  },
+  {
+    "date": "2026-12-27T03:38:51Z",
+    "portfolio_value": 958010.893545339,
+    "daily_return_pct": -0.009673856902625566,
+    "weights": {
+      "BTC": 0.09884547381039772,
+      "ETH": -0.09947786126178045,
+      "XRP": 0.14192525266564762,
+      "SOL": -0.14088543832058562,
+      "CASH": 0.5188659739415885
+    },
+    "actions": {
+      "BTC": "HOLD",
+      "ETH": "HOLD",
+      "XRP": "HOLD",
+      "SOL": "HOLD"
+    },
+    "dry_run": true,
+    "reasoning": {
+      "BTC/ETH": {
+        "spread_zscore": -1.2268675469196382,
+        "spread_change": -0.045146532346143076,
+        "unrealized_pnl_obs": -5.418305357501801,
+        "action_probs": {
+          "HOLD": 0.0013479557819664478,
+          "ENTER_LONG": 0.9393029808998108,
+          "ENTER_SHORT": 0.018155528232455254,
+          "EXIT": 0.04119356349110603
+        },
+        "chosen_action": "ENTER_LONG",
+        "explanation": "스프레드 z-score -1.23 (평균보다 낮은 쪽) — BTC 매수/ETH 매도로 롱 진입 (모델 확신도 94%)."
+      },
+      "XRP/SOL": {
+        "spread_zscore": -1.1584564288260115,
+        "spread_change": -0.0016354532903299912,
+        "unrealized_pnl_obs": 10.196541501129872,
+        "action_probs": {
+          "HOLD": 0.3460257351398468,
+          "ENTER_LONG": 0.10961056500673294,
+          "ENTER_SHORT": 0.42415276169776917,
+          "EXIT": 0.12021093815565109
+        },
+        "chosen_action": "ENTER_SHORT",
+        "explanation": "스프레드 z-score -1.16 (평균보다 낮은 쪽) — XRP 매도/SOL 매수로 숏 진입 (모델 확신도 42%) — 교과서적 평균회귀 방향(롱(스프레드 확대 기대))과는 반대로 진입."
+      }
+    }
   }
 ]
